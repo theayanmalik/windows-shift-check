@@ -1,0 +1,13 @@
+{
+  "hostName": "LAB-SETTLE-02",
+  "drives": [
+    {"DeviceID":"C:", "Size":100000000000, "FreeSpace":15000000000},
+    {"DeviceID":"D:", "Size":200000000000, "FreeSpace":8000000000}
+  ],
+  "services": [
+    {"name":"EventLog", "status":"Running"},
+    {"name":"Winmgmt", "status":"Stopped"}
+  ],
+  "patchDays": 42,
+  "reboot": true
+}
